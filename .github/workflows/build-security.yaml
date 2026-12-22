@@ -11,6 +11,7 @@ on:
       - 'cmd/**'
       - 'platform-monitoring/operator/**'
       - 'monitor-snapshot/release-8.5/operator/**'
+      - 'monitor-snapshot/release-8.5/ansible-monitor.tar.gz'
       - 'scripts/**'
       - 'reload/**'
       - 'go.mod'
